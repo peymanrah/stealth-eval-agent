@@ -1,0 +1,10 @@
+# Core dependencies
+playwright>=1.40.0
+playwright-stealth>=1.0.0
+
+# Data handling
+pandas>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+aiofiles>=23.0.0

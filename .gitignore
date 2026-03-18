@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Browser profile (persistent session data)
+browser_profile/
+
+# Debug screenshots
+debug_*.png
+
+# Evaluation output (generated at runtime)
+evaluation_results/
+
+# Synthetic prompts (generated at runtime)
+synthetic_prompts/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
